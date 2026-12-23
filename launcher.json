@@ -2,5 +2,33 @@
   "version": "v0.2",
   "build_id": "v0.2-dll-1",
   "force_reinstall": false,
-  "download_url": "https://singular-vacherin-2c662f.netlify.app/Game.zip"
+  "download_url": "https://singular-vacherin-2c662f.netlify.app/Game.zip",
+  "banner_text": "Update v0.2 is here",
+  "news": {
+    "title": "Welcome to Stumble Coral",
+    "author": "Developed and maintained by tundemylove & y6zxro",
+    "version_label": "v0.2",
+    "bullets": [
+      ["Added ", " Classic Tournaments", " Now You Can Play Tours!"],
+      ["Fixed ", " TourX Rewards", " Now You Actually get the Rewards"],
+      ["Custom Game", " has round time and bots on by default", ""]
+    ]
+  },
+  "updates_cards": [
+    {
+      "tag": "FIX",
+      "title": "Update v0.2",
+      "meta": "BUILD 34  19 Dec",
+      "bullets": [
+        "Added Classic Tournaments",
+        "TourX Rewards Work"
+      ]
+    },
+    {
+      "tag": "FIX",
+      "title": "Update v0.1",
+      "meta": "BUILD 24  16 Dec",
+      "bullets": []
+    }
+  ]
 }
