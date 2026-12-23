@@ -1,8 +1,6 @@
 {
-  "version": "1.0.4f",
-  "build_id": "dll-2026-12-23-1",
-  "wipe_on_change": true,
-  "update_available": true,
-  "force_update": true,
+  "version": "v0.2",
+  "build_id": "v0.2-dll-1",
+  "force_reinstall": false,
   "download_url": "https://singular-vacherin-2c662f.netlify.app/Game.zip"
 }
